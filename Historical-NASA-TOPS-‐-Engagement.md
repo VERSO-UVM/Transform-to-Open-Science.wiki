@@ -278,3 +278,226 @@ If you are the subject or have witnessed any unacceptable behaviors, including b
 immediately notify a meeting host. Notification should be done by contacting a host via direct chat or by emailing <chelle.gentemann@nasa.gov> 
 or <yvonne.ivey@nasa.gov>. Anyone experiencing or witnessing behaviors that constitute an immediate or serious threat to public safety is advised
 to call 911 or your local emergency contact number.
+
+# NASA Open Science at AGU 2022
+
+Below are recordings of the NASA open science session held at the American Geophysical Union 2022 Fall Meeting.
+
+| Session | Title | 
+| - | - |
+| TH33H | [NASA Open Science Events, Curricula, and Opportunities](https://assets.agu.org/video/upload/v1671113797/aguorg-fm22/Wed_S103cd_1245_161399_fmzo1f.mp4) |
+| TH15G | [Data and Open Science for Capable Communities and Scientific Discovery](https://assets.agu.org/video/upload/v1670954893/aguorg-fm22/160558_mys8ze.mp4) |
+| TH25E | [USGEO: Engaging the Earth Observations Enterprise](https://assets.agu.org/video/upload/v1671036345/aguorg-fm22/158866_tfqepd.mp4) |
+| TH25F | [Mass Change Town Hall](https://assets.agu.org/video/upload/v1671036029/aguorg-fm22/159238_jcmgya.mp4) |
+| TH23C | [NASA's Surface Deformation and Change Update Town Hall](https://assets.agu.org/video/upload/v1671462412/aguorg-fm22/159478_m1ixhe.mp4) |
+| TH15A | [NASA Living with a Star Town Hall](https://assets.agu.org/video/upload/v1670959324/aguorg-fm22/Mon_S102ab_1830_157417_kltsy7.mp4) |
+| TH43H | [NASA ICESat-2 Applications Town Hall: New Expedited Latency Enables Expanded Utility](https://assets.agu.org/video/upload/v1671199086/aguorg-fm22/Thu_S105d_1245_161620_yssveg.mp4) |
+| TH13A | [NASA Planetary Science Division Town Hall](https://assets.agu.org/video/upload/v1670954374/aguorg-fm22/Mon_S102cd_1245_156694_dpa2ui.mp4) |
+| TH43C | [NASA Earth Science Division Town Hall](https://assets.agu.org/video/upload/v1671154878/aguorg-fm22/Thu_S102ab_1245_159176_wy4zrn.mp4) |
+| TH25I | [NASA Sea-Level Change Team: From Observation to Actionable Information](https://assets.agu.org/video/upload/v1671036277/aguorg-fm22/161304_yjawfd.mp4) |
+| TH53D | [NASA Technology Investments for Future Science Missions](https://assets.agu.org/video/upload/v1671306985/aguorg-fm22/Fri_S102ab_1245_160533_fqgzvp.mp4) |
+| TH53F | [NASA's Earth System Observatory – Atmospheric Observing System](https://assets.agu.org/video/upload/v1671306936/aguorg-fm22/Fri_S103ab_1245_161094_dtmqd9.mp4) |
+| TH35H | [NASA SMD Open-Source Science Initiative](https://assets.agu.org/video/upload/v1671120915/aguorg-fm22/161599_fso25v.mp4) |
+| TH25G | [NASA's Earth Information System (EIS): Enabling Open, Accessible, and Integrated Earth System Science](https://assets.agu.org/video/upload/v1671724428/aguorg-fm22/160499_arwdzt.mp4) |
+| TH13F | [The Earth in Living Color: NASA's Surface Biology and Geology Designated Observable](https://assets.agu.org/video/upload/v1671724503/aguorg-fm22/159943_xoqktw.mp4) |
+
+# Year of Open Science Conference Participation
+
+With the White House declaring 2023 as the Year of Open Science, the NASA Transform to Open Science (TOPS)  team will be participating in conferences across the nation (and internationally) to encourage the wider scientific community to join us in promoting, strengthening, and engaging with open science.
+
+Proposals for TOPS attendance at open science conferences can be submitted, tailored to your organizational and audience needs. Our engagement opportunities offer a range of options, including open science-themed collateral, NASA TOPS Booths, and Workshops. While we cannot guarantee acceptance, we welcome your proposals for consideration.
+
+
+| NASA TOPS Booth | Town Hall | Panel    | Open Science Workshops | Plenary or Keynote | Student/ECR Conference | Open Science Theme |
+| --------------- | --------- | ---------| ---------------------- | ------------------ | ---------------------- | ------------------ |
+| &#10004;        | &#10004;  | &#10004; | &#10004;               | &#10004;           | &#10004;               | &#10004;           |
+
+**Three Easy Steps To Get Started**
+
+1. Check out the [TOPS conferences calendar](https://github.com/nasa/Transform-to-Open-Science/blob/main/docs/Area1_Engagement/Outreach/tops_conferences.md) to see where we already plan to be in 2023,
+2. Sign up for the [TOPS email list](https://nasa.github.io/Transform-to-Open-Science/signup/) to receive our announcements about additions or changes to that list, and
+3. Use this [contact form](https://forms.gle/Um3KpsZw2FHXpNju9) to set up a meeting to discuss needs and outcomes.
+
+**Have a novel idea for how to bring TOPS to your next event? [Contact us!](https://forms.gle/Um3KpsZw2FHXpNju9)**
+## TOPS Collaborations Within NASA
+The following are key elements of TOPS' strategy for engagement within the NASA community or TOPS' "inreach" strategy.
+### Communities of Practice
+A community of practice is defined as a group of people who share a craft or a profession, in this case, those participating in or advocating for open-source science within and outside of NASA. To develop a community of practice in NASA, TOPS will build awareness and acceptance of the benefits of collaborative open-source science. Our team will:
+ - Create a vibrant digital community through GitHub
+ - Create an informative email list
+ - Provide updates using social media
+ - Share success stories and co-develop articles that share open science wins
+ - Develop 3 [Space Apps Challenges](https://www.spaceappschallenge.org) centered around:
+    - Identifying a new method for explaining the results of a NASA research project through art, literature, music and/or some other artform to be mindful of making the scientific research explainable and accessible to those with different cultural, socioeconomic and ethnic backgrounds
+    - Creating a new metric (altmetrics), that monitor online reader behavior, social media interactions, applied, social, and or economic uses of open science research as a new method of evaluating research impact
+    - Developing an app where users can input short, text phrases and the query is artistically matched with and returns NASA imagery that matches the phrase or thought using machine learning/artificial intelligence
+ - Engage with NASA’s Minority University Research and Engagement Program (MUREP)
+ - Engage stakeholders through the [ESIP Open Source Science Transformation Cluster](https://wiki.esipfed.org/Open_Science_Cluster)
+### TOPS Champions
+It is important to develop and maintain relationships once we’ve built them. TOPS Champions are empowered open science ambassadors that include scientists, staff, thought-leaders, community partners, academic institutions,NASA partners, and YOU! We can’t build a robust community without your help. If you want to be a TOPS Champion, contact us and [join our email list](https://nasa.github.io/Transform-to-Open-Science/signup/)! 
+
+# Online Community Strategy
+
+The following describes the Transform to Open Science (TOPS) team's strategy and proposed process for building an online community. 
+
+
+## Community Forums
+
+The TOPS community forums are monthly exchanges of about an hour in length which are open to the public. Anyone who has joined the TOPS [listserv](https://github.com/nasa/Transform-to-Open-Science#join-tops-mailing-list) receives an invitation to register for upcoming forums, with an announcement also posted on the [TOPS GitHub](https://github.com/nasa/Transform-to-Open-Science#announcements). Forum recordings and slides and posted in the [TOPS GitHub](https://github.com/nasa/Transform-to-Open-Science/tree/main/docs/Area1_Engagement/Community_Forums). In cases where recordings are not taken, transcriptions will be made available, if possible.
+
+The purpose of the Community Forums is to invite members of the NASA SMD community to become aware of and engage in conversation about upcoming events and recent progress on TOPS initiatives directly from the TOPS team. Further, these events can be leveraged to collect feedback from the community on TOPS core areas and activities, such as the Open Science 101, the Year of Open Science, and upcoming conference presentations etc. The community forum will also likely be leveraged for specific topics in the future, such as a “workshop” on responding to ROSES or an introduction to SMD-specific open science policy. 
+
+The TOPS team is committed to making these events as accessible as possible, and try to achieve this in the following manner:
+* Holding the forum virtually 
+* Providing transcription both during and after the meeting 
+* Providing recordings
+* Adding alt-text to images and slides
+
+To encourage participation, the TOPS team leverages tools such as Jamboard, Mentimeter, and the chat during meetings. Participants are also encouraged to send in questions prior to the meeting, as well as utilize the chat during the event. Although the community forum events allow the community to see members of the TOPS Core team speak, it is scheduled during the weekday and during work hours, which limits who can attend. Furthermore, these events only occur monthly, requiring some other avenue of communication to be leveraged to preserve community engagement throughout the month.  
+
+
+## TOPS Slack
+
+TOPS Slack is used for project coordination among NASA civil servants and scientists already involved in open science at NASA, and by collaborators such as the Open Science 101 SMEs and TOPS panel members.
+
+The TOPS Slack is primarily used to share the date, time, and location of open science events occurring at NASA and beyond. As such, Slack is utilized primarily as a coordination and information-sharing platform, and is not being actively used for reinforcing and building community. 
+
+
+## Open Science Stories Blog
+
+<!--
+The purpose of the open science stories is to demonstrate the benefits of open science through examples from the NASA science community, and to provide examples of scientists who have overcome barriers and challenges in order to practice science openly. They are found [here](/docs/Area1_Engagement/Open-Science-Stories/readme.md) and on the [science.nasa.gov blog](https://science.nasa.gov/open-science/transform-to-open-science/stories).
+-->
+
+The purpose of the open science stories is to demonstrate the benefits of open science through examples from the NASA science community, and to provide examples of scientists who have overcome barriers and challenges in order to practice science openly. They are found [here](/docs/Area1_Engagement/Open-Science-Stories/readme.md).
+
+
+## TOPS GitHub
+
+The TOPS GitHub is primarily used for information sharing. The different “areas” are aligned with TOPS areas of action, and contain recommendations for engagement, curriculum formation, and broadening participation in open science at NASA. 
+
+There are some underutilized GitHub features which could be leveraged to create an atmosphere that encourages camaraderie, resource sharing, and genuine connection. Chief among these are GitHub Issues and GitHub Discussions. GitHub designed *Issues* primarily, for the reporting of bugs and feature defects (one GitHub employee describes Issues as an “active to-do list”), while *Discussions* is meant for asking open questions, brainstorming about how to use existing or new features, and for asking open questions. The best-maintained repositories have a clear distinction between the type of information and conversation that ought to be submitted to these two spaces. **It is recommended that TOPS distinguish between the use of Issues and Discussions in order to create a more welcoming environment for getting started with open science.**
+
+It is recommended that **GitHub Issues** be used for submitting suggested changes, additions or deletions to content which has already been added to the GitHub. Thus, Issues will be used to collect feedback on current plans, timelines, and content. Suggestions about new content, information on a particular open tool, or asking general questions should take place in Discussions. 
+
+It is recommended that **GitHub Discussions** be used for general Q&A, asking for community stories and experiences, and beginning conversations on new or existing open science topics. Best practice dictates that, in order to engage a community, content ought to be focused on a particular persona, content should be diverse (e.g., polls, open questions, and blogs), and should occur on a weekly or monthly schedule. It is recommended that the TOPS Core team create a weekly schedule for polls and Q&A that match the theme of the upcoming community forums. Different topics will have their own discussion thread, and a new topic will be introduced on a weekly basis until we get to the Year of Open Science launch. For example, an open question that is connected to the theme of the upcoming community forum could be asked, to help inform the agenda of the upcoming event. We can even invite other online communities to “sit in” our discussions, and engage with us during planned, collaborative events. Even the organization of the discussion space can help to create a particular community, by theming the categories around the type of conversations we want folks to be having with us and one another. 
+
+Content and discussions must also be actively moderated to:
+* Decrease off-topic conversations
+* Ensure adherence to the code of conduct
+* Response to questions and concerns
+* Integrate comments into future content 
+
+## Twitter
+
+Our goal on social media is to not just share announcements and amazing and compelling open science stories, but do so in a way that is understandable and connects the public to our content. That's our philosophy when we use social media. We hope to show people the importance of open science and  demonstrate how it can benefit their lives. 
+
+## General Community Building Tips
+
+Preliminary online research suggests the following about building an online community:
+* Diverse content is needed. An online space must have “more than blog posts,” and invite newcomers to engage with content beyond reading. Polls and moderated discussions can help create a collaborative atmosphere. Here are some [suggestions](https://community.mightynetworks.com/posts/free-guide-1k-great-community-questions?ai=60a4ec40-079b-4465-aa8d-8a1a2780406e&_ga=2.39007715.1977069232.1660244631-20294202.1660244631) for discussion questions.
+* The online space should have a “year in the life” plan, that includes a full calendar of how members can engage with the community. Monthly themes and detailed, weekly calendars can assist with this. 
+* The space must be actively moderated by someone with the ability to hide and remove content, as well as flag those violating the code of conduct. 
+* Individuals like to have an understanding of their role in the community. Point folks to how they can engage individually, as well as members of other organized groups. Part of this is understanding the type of person who is going to put energy into engaging with the online content that is being created. 
+* Collaboration since the start of the pandemic has been continually evolving. Facilitation and community-building needs to be aware of the changes taking place and adapt accordingly. TOPS will attempt to stay current on best practices for remote and distributed collaboration, including: designing remote meetings, determining participation guidelines, and developing interaction platforms (e.g., shared notes). 
+
+# Community Participation Model 
+To reach the broadest of communities, our TOPS team seeks to form equitable partnerships with academic institutions, non-profits, professional societies, and other government agencies. When working with others to build a vibrant equitable community, we define our goals and objectives for groups of community partners, focusing on the roles the community partners serve and potential ways we can collaborate. We co-create thoughtful calls of action and together develop a shared understanding and determine appropriate collaborations that will benefit all parties. 
+
+| ![CSCCE_CPM_Final_with-logo-01-1024x668.jpg](./CSCCE_CPM_Final_with-logo-01-1024x668.jpg) |
+|:--:|
+| <b>Image courtesy of The Center for Scientific Collaboration and Community Engagement via [https://www.cscce.org/resources/cpm/](https://www.cscce.org/resources/cpm/)</b>|
+
+Here are some ways we collaborate and communicate with communities:
+
+ - [Host community forums](/docs/Area1_Engagement/Community_Forums/readme.md)
+
+ - Participate in webinars at community meetings
+
+ - [Co-develop open science curricula](/docs/Area2_Capacity_Sharing/OpenCore/readme.md)
+
+ - Co-create a [forum](https://github.com/nasa/Transform-to-Open-Science/discussions) with diverse voices/perspectives
+
+ - Co-create articles of success
+
+ - Develop podcast with the Geoscience and Remote Sensing Society (GRSS), a technical society of the Institute of Electrical and Electronics Engineers (IEEE)
+
+ - Collaborate with communities focused on historically underrepresented groups
+
+ - Promote open science in [High Priority Publications](/docs/Area1_Engagement/Outreach/tops_publications.md), through a roadshow (virtual if necessary) to brief editorial boards of top science publications, publishing pieces in high priority publications - scientific and popular media forms, and write Op-eds in key publications
+
+If your community is interested in working together, please contact us.
+<img align="right" src="Communities_CynthiaHall.png" width="300" alt="image showing domaine, community, and practice">
+
+
+# Creating Community: Our Ground Game
+Open Science is built on community. Central to its success is diversity, inclusivity, accessibility and equity. NASA’s Transform to Open Science (TOPS) efforts can’t be successful without working with diverse communities. When we learn from each other, we all come out stronger. 
+
+
+With 2023 on the horizon and the Year of Open Science quickly approaching, our efforts revolve around two primary areas of focus: [inreach to existing](./inreach.md) communities of practice and [outreach](./outreach.md) to communities of potential. 
+
+Critical to these relationships is open, candid, and complete two-way communication.  In the spirit of openness and transparency, the TOPS team will hold a series of community engagement forums. 
+
+## Community Forums and Listening Sessions
+These sessions will educate the public about NASA’s Open-Source science Initiative (OSSI) and the TOPS program and create conversation where people can engage with us, give feedback on initiatives, and discuss opportunities and challenges. These sessions will feature an open-source science advocate/practitioner or discuss a topic of interest, followed by a listening session where participants have an opportunity to shape the conversation. The ultimate goal of the sessions is to have the community transition into long-term partnerships with increased community involvement.
+
+### Come join us! 
+
+No Upcoming Community Forums
+
+## Community Panel
+The TOPS Community Panel is another way we create community and discover best practices for engagement. This event brings together leaders from the open science, open source software, and data science communities with the NASA TOPS team for a detailed review of TOPS plans and vibrant discussion.  Panelists review and provide input on NASA’s strategy for transitioning to open-source science. Feedback helps us shape engagement and community building practices for the Year of Open Science in 2023. Information on the latest panel can be found [here](/docs/Area1_Engagement/Community_Panels/readme.md).
+
+## Conferences and Workshops
+
+Throughout 2023, the Year of Open Science, TOPS will build capacity for practicing open-source science by [attending scientific conferences](/docs/Area1_Engagement/Outreach/tops_conferences.md) across the nation. 
+
+Our team will: 
+
+ - Build our [email list](https://nasa.github.io/Transform-to-Open-Science/signup/) and expand our brand footprint 
+ - Engage with large conference societies (i.e. AGU, AMS, AAS, AAAS) to designate 2023 conference theme with a focus of open science
+ - Lead regular discussions of open science practices and initiatives in 2023 and beyond at many major scientific conferences
+ - Educate stakeholders through a comprehensive curriculum workshop
+
+## Citizen Science
+We realize that the road to making open science a reality doesn’t begin and end with academics and NASA scientists. We want to reach science-interested populations too! Citizen science provides an opportunity for the general science-interested public to get involved with scientific research to address societal needs, particularly those at a regional or local level, and to advance innovation. [In citizen science](https://www.citizenscience.gov), community members “formulate research questions, conduct scientific experiments, collect and analyze data, interpret results, make new discoveries, develop technologies and applications, and solve complex problems."
+
+NASA has been engaged in numerous citizen science projects across SMD and this is another exciting opportunity to do more! 
+
+NASA TOPS will promote the inclusion of citizen and participatory science as integral parts of open science policies and practices at the national and international levels through the following tactics. We will: 
+ - Host webinars or listening sessions with the citizen science organizations
+ - Promote TOPS curricula across their organization/communities
+ - Highlight success stories around open science efforts
+
+
+# TOPS Events for 2024
+
+Sync your calendar to ours using Google Calendar! [GCAL](https://calendar.google.com/calendar/embed?), [ICAL](https://calendar.google.com/calendar/ical/tce6loed2q1rnej3q8t3i0sha0%40group.calendar.google.com/public/basic.ics)
+
+|Date |Conference |City | TOPS Conference Focus Area | 
+| - | - | - | - |
+| Dec 11 - 15, 2023 | American Geophysical Union (AGU) Fall Meeting | San Francisco, CA | BPS, Planetary, Helio, Earth, Astro |
+| Jan 7 - 11, 2024 | American Astronomical Society (AAS) | New Orleans, LA | Astro |
+| Jan 28 - Feb 1, 2024 | American Meteorological Society (AMS) | Baltimore, MD | Helio, Earth |
+| Feb 15 - 17, 2024 | American Association for the Advancement of Science (AAAS) Meeting | Denver, CO | BPS, Planetary, Helio, Earth, Astro |
+| Feb 18 - 23, 2024 | AGU: Ocean Sciences Meeting | New Orleans, LA | Planetary, Earth |
+| Mar 20 - 23, 2024 | National Science Teaching Association (NSTA) | Denver, CO | BPS, Planetary, Helio, Earth, Astro |
+| Apr 3 - 8, 2024 | ECLIPSE | Uvalde, TX | Planetary, Astro |
+| Sep 22 - 24, 2024 | The Geological Society of America (GSA) Connects | Anaheim, CA | Earth |
+| Oct 31 - Nov 2, 2024 | Society for the Advancement of Chicanos and Native Americans in Science (SACNAS) | Phoenix, AZ | HUGs |
+| Dec 9 - 13, 2024 | American Geophysical Union (AGU) Fall Meeting | Washington, D.C. | BPS, Planetary, Helio, Earth, Astro |
+
+#### Acronyms
+* BPS = Biological and Physical Sciences Division
+* Planetary = Planetary Sciences Division 
+* Helio = Heliophysics Division
+* Earth = Earth Science Division
+* Astro = Astrophysics Division
+* HUGs = Historically Underrepresented Groups
+
+# Publications by TOPS and TOPS Team Members
+- [5 mistakes that landed me a dream job at NASA HQ](https://medium.com/@cgentemann/5-mistakes-to-nasa-dfac91c67910)
+- [Opening Up to Open Science](https://issues.org/opening-up-open-science-gentemann-erdmann-kroeger/)
+- [How to write a great NASA proposal](https://medium.com/nasa-butterfly/how-to-write-a-great-nasa-proposal-2c6010faf7ab)
+
+Find more of our materials on [Zenodo](https://zenodo.org/communities/tops).
